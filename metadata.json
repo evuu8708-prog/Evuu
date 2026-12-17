@@ -1,0 +1,6 @@
+{
+  "name": "Waverly: Campus Chronicles",
+  "description": "A voiced college life narrative simulation at Waverly University with expressive characters, branching campus weeks, and interactive spoken conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
